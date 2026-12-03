@@ -35,6 +35,7 @@ My current professional focus is progressing from enterprise IT support into Win
 
 | Choose a track | Start here |
 |---|---|
+| **IT Support & Infrastructure — vacancy-aligned readiness** | [Role requirements, official learning resources, practical labs and readiness checklist](./learning-hub/it-support/README.md) |
 | **MIS master's preparation** | [Graduate curriculum, study resources, labs and assessments](./learning-hub/mis/README.md) |
 | **German A1 → C2** | [Level-by-level courses, practice and exam preparation](./learning-hub/german/README.md) |
 | **Real engineering failures** | [Netflix, Cloudflare, GitHub, Spotify and Google SRE investigations](./learning-hub/engineering-incidents/README.md) |
