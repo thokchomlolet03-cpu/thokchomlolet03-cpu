@@ -14,6 +14,7 @@
 | Launch | What you get | Best first click |
 |---|---|---|
 | **[Book reading list](#book-reading-list)** | Reading order, progress and authorized PDFs for information, computation, systems design and discovery | **[Read Hamming next](#where-to-start)** |
+| **🖥️ [IT Support & Infrastructure — vacancy-aligned preparation](it-support/README.md)** | Historical ARRISE RAK IT Support Specialist requirements, official learning links, practical labs and interview-readiness tracker | **[Start with the requirement map](it-support/REQUIREMENTS.md)** |
 | **📝 [GRE General Test preparation](gre/README.md)** | Quantitative and verbal reasoning, analytical writing, official resources, 12-month roadmap and progress tracking | **[Start with the GRE diagnostic](gre/ROADMAP.md#first-week)** |
 | **🎓 [MIS master's preparation — graduate study](mis/README.md)** | 82-week independent graduate curriculum, official university resources, diagnostic, labs, timed exams and research capstone | **[Start the MIS track](mis/README.md)** |
 | **🏅 [World-class free courses — official-source directory](WORLD_CLASS_FREE_COURSES.md)** | Exceptional free training from Cisco, Red Hat, AWS, Harvard, MIT, NASA, Y Combinator, Goethe, FAO and more; honest exam/certificate caveats | **[Open the curated collection](WORLD_CLASS_FREE_COURSES.md)** |
